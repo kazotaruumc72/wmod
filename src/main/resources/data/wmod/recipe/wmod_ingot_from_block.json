@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "wmod:wmod_block"
+  ],
+  "result": { "id": "wmod:wmod_ingot", "count": 9 }
+}

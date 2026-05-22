@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "##",
+    "#S",
+    " S"
+  ],
+  "key": {
+    "#": "wmod:wmod_ingot",
+    "S": "minecraft:stick"
+  },
+  "result": { "id": "wmod:wmod_axe", "count": 1 }
+}

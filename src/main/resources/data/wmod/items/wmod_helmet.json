@@ -1,0 +1,8 @@
+{
+  "type": "helmet",
+  "material": "wmod:wmod",
+  "restrictions": {
+    "denied_dimensions": ["minecraft:the_nether"],
+    "dimension_message": "Le casque en wmod fond dans le Nether. Téléportation annulée."
+  }
+}

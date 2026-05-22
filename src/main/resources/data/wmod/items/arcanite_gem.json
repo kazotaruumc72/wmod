@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "restrictions": {
+    "allow_in_ender_chest": false,
+    "ender_chest_message": "L'arcanite trouble les ender chests."
+  }
+}

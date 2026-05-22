@@ -1,0 +1,10 @@
+{
+  "type": "sword",
+  "material": "wmod:wmod",
+  "attack_damage": 3.0,
+  "attack_speed": -2.4,
+  "restrictions": {
+    "denied_dimensions": ["minecraft:the_end"],
+    "dimension_message": "L'épée de wmod ne supporte pas l'énergie de l'End. Téléportation annulée."
+  }
+}

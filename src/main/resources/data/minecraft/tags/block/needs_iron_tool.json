@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "wmod:wmod_block",
+    "wmod:wmod_ore",
+    "wmod:deepslate_wmod_ore"
+  ]
+}

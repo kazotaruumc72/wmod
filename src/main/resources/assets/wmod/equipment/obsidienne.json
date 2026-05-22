@@ -1,0 +1,6 @@
+{
+  "layers": {
+    "humanoid":          [ { "texture": "wmod:obsidienne" } ],
+    "humanoid_leggings": [ { "texture": "wmod:obsidienne" } ]
+  }
+}

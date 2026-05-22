@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "wmod:block/wmod_block" }
+  }
+}

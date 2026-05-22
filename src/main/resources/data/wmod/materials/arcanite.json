@@ -1,0 +1,20 @@
+{
+  "tool": {
+    "durability": 3000,
+    "mining_speed": 12.0,
+    "attack_damage_bonus": 6.0,
+    "enchantability": 30,
+    "incorrect_for_drops_tag": "minecraft:incorrect_for_netherite_tool",
+    "repair_items_tag": "wmod:repairs_arcanite_tools"
+  },
+  "armor": {
+    "durability_multiplier": 40,
+    "defense": { "helmet": 4, "chestplate": 9, "leggings": 7, "boots": 4, "body": 12 },
+    "enchantability": 25,
+    "equip_sound": "minecraft:item.armor.equip_netherite",
+    "toughness": 3.0,
+    "knockback_resistance": 0.15,
+    "repair_items_tag": "wmod:repairs_arcanite_tools",
+    "asset_id": "wmod:arcanite"
+  }
+}

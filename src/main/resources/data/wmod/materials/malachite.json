@@ -1,0 +1,20 @@
+{
+  "tool": {
+    "durability": 1500,
+    "mining_speed": 6.0,
+    "attack_damage_bonus": 3.0,
+    "enchantability": 20,
+    "incorrect_for_drops_tag": "minecraft:incorrect_for_diamond_tool",
+    "repair_items_tag": "wmod:repairs_malachite_tools"
+  },
+  "armor": {
+    "durability_multiplier": 30,
+    "defense": { "helmet": 4, "chestplate": 10, "leggings": 8, "boots": 4, "body": 11 },
+    "enchantability": 12,
+    "equip_sound": "minecraft:item.armor.equip_iron",
+    "toughness": 4.0,
+    "knockback_resistance": 0.2,
+    "repair_items_tag": "wmod:repairs_malachite_tools",
+    "asset_id": "wmod:malachite"
+  }
+}

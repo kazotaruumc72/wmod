@@ -1,0 +1,8 @@
+{
+  "type": "ore",
+  "strength": 3.0,
+  "resistance": 3.0,
+  "sound_group": "stone",
+  "xp_min": 2,
+  "xp_max": 5
+}

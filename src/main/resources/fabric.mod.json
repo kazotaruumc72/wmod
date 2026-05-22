@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "wmod",
+  "version": "${version}",
+  "name": "Wmod",
+  "description": "Mod customisable : minerais, outils, armes et armures.",
+  "authors": ["Kazotaruu"],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/wmod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "fr.kazotaruu.wmod.Wmod"
+    ]
+  },
+  "mixins": [
+    "wmod.mixins.json"
+  ],
+  "accessWidener": "wmod.accesswidener",
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

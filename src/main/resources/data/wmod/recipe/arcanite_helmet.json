@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "###",
+    "# #"
+  ],
+  "key": {
+    "#": "wmod:arcanite_gem"
+  },
+  "result": { "id": "wmod:arcanite_helmet", "count": 1 }
+}

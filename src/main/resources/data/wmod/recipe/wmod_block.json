@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "wmod:wmod_ingot"
+  },
+  "result": { "id": "wmod:wmod_block", "count": 1 }
+}

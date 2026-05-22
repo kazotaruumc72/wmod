@@ -1,0 +1,20 @@
+{
+  "tool": {
+    "durability": 800,
+    "mining_speed": 8.0,
+    "attack_damage_bonus": 2.0,
+    "enchantability": 25,
+    "incorrect_for_drops_tag": "minecraft:incorrect_for_iron_tool",
+    "repair_items_tag": "wmod:repairs_amethyst_tools"
+  },
+  "armor": {
+    "durability_multiplier": 12,
+    "defense": { "helmet": 2, "chestplate": 5, "leggings": 4, "boots": 2, "body": 5 },
+    "enchantability": 25,
+    "equip_sound": "minecraft:item.armor.equip_diamond",
+    "toughness": 0.0,
+    "knockback_resistance": 0.05,
+    "repair_items_tag": "wmod:repairs_amethyst_tools",
+    "asset_id": "wmod:amethyst"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "layers": {
+    "humanoid":          [ { "texture": "wmod:arcanite" } ],
+    "humanoid_leggings": [ { "texture": "wmod:arcanite" } ]
+  }
+}

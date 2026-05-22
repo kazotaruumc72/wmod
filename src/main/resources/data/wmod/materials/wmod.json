@@ -1,0 +1,26 @@
+{
+  "tool": {
+    "durability": 2500,
+    "mining_speed": 10.0,
+    "attack_damage_bonus": 5.0,
+    "enchantability": 22,
+    "incorrect_for_drops_tag": "minecraft:incorrect_for_netherite_tool",
+    "repair_items_tag": "wmod:repairs_wmod_tools"
+  },
+  "armor": {
+    "durability_multiplier": 25,
+    "defense": {
+      "helmet": 3,
+      "chestplate": 8,
+      "leggings": 6,
+      "boots": 3,
+      "body": 11
+    },
+    "enchantability": 15,
+    "equip_sound": "minecraft:item.armor.equip_diamond",
+    "toughness": 2.0,
+    "knockback_resistance": 0.1,
+    "repair_items_tag": "wmod:repairs_wmod_tools",
+    "asset_id": "wmod:wmod"
+  }
+}

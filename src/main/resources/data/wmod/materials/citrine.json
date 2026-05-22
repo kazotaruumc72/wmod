@@ -1,0 +1,20 @@
+{
+  "tool": {
+    "durability": 500,
+    "mining_speed": 7.0,
+    "attack_damage_bonus": 3.0,
+    "enchantability": 18,
+    "incorrect_for_drops_tag": "minecraft:incorrect_for_stone_tool",
+    "repair_items_tag": "wmod:repairs_citrine_tools"
+  },
+  "armor": {
+    "durability_multiplier": 18,
+    "defense": { "helmet": 2, "chestplate": 6, "leggings": 5, "boots": 2, "body": 6 },
+    "enchantability": 15,
+    "equip_sound": "minecraft:item.armor.equip_gold",
+    "toughness": 1.0,
+    "knockback_resistance": 0.0,
+    "repair_items_tag": "wmod:repairs_citrine_tools",
+    "asset_id": "wmod:citrine"
+  }
+}

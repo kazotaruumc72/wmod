@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "#",
+    "#",
+    "S"
+  ],
+  "key": {
+    "#": "wmod:arcanite_gem",
+    "S": "minecraft:stick"
+  },
+  "result": { "id": "wmod:arcanite_sword", "count": 1 }
+}

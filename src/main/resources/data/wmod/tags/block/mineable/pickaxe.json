@@ -1,0 +1,28 @@
+{
+  "replace": false,
+  "values": [
+    "wmod:wmod_block",
+    "wmod:wmod_ore",
+    "wmod:deepslate_wmod_ore",
+
+    "wmod:amethyst_block",
+    "wmod:amethyst_ore",
+    "wmod:deepslate_amethyst_ore",
+
+    "wmod:arcanite_block",
+    "wmod:arcanite_ore",
+    "wmod:deepslate_arcanite_ore",
+
+    "wmod:citrine_block",
+    "wmod:citrine_ore",
+    "wmod:deepslate_citrine_ore",
+
+    "wmod:malachite_block",
+    "wmod:malachite_ore",
+    "wmod:deepslate_malachite_ore",
+
+    "wmod:obsidienne_block",
+    "wmod:obsidienne_ore",
+    "wmod:deepslate_obsidienne_ore"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "layers": {
+    "humanoid": [
+      { "texture": "wmod:wmod" }
+    ],
+    "humanoid_leggings": [
+      { "texture": "wmod:wmod" }
+    ]
+  }
+}

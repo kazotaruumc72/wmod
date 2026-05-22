@@ -1,0 +1,6 @@
+{
+  "layers": {
+    "humanoid":          [ { "texture": "wmod:amethyst" } ],
+    "humanoid_leggings": [ { "texture": "wmod:amethyst" } ]
+  }
+}

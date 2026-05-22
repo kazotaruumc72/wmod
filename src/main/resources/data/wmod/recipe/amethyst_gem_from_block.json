@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "wmod:amethyst_block"
+  ],
+  "result": { "id": "wmod:amethyst_gem", "count": 9 }
+}

@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "fr.kazotaruu.wmod.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "SlotEnderChestMixin",
+    "PlayerTeleportMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

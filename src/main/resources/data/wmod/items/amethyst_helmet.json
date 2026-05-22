@@ -1,0 +1,8 @@
+{
+  "type": "helmet",
+  "material": "wmod:amethyst",
+  "restrictions": {
+    "denied_dimensions": ["minecraft:the_nether"],
+    "dimension_message": "L'améthyste éclate dans le Nether. Téléportation annulée."
+  }
+}

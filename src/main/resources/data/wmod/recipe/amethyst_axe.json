@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "##",
+    "#S",
+    " S"
+  ],
+  "key": {
+    "#": "wmod:amethyst_gem",
+    "S": "minecraft:stick"
+  },
+  "result": { "id": "wmod:amethyst_axe", "count": 1 }
+}

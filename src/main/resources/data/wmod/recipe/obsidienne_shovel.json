@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "#",
+    "S",
+    "S"
+  ],
+  "key": {
+    "#": "wmod:obsidienne_gem",
+    "S": "minecraft:stick"
+  },
+  "result": { "id": "wmod:obsidienne_shovel", "count": 1 }
+}

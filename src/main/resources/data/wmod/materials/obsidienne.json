@@ -1,0 +1,20 @@
+{
+  "tool": {
+    "durability": 4000,
+    "mining_speed": 5.0,
+    "attack_damage_bonus": 7.0,
+    "enchantability": 8,
+    "incorrect_for_drops_tag": "minecraft:incorrect_for_netherite_tool",
+    "repair_items_tag": "wmod:repairs_obsidienne_tools"
+  },
+  "armor": {
+    "durability_multiplier": 50,
+    "defense": { "helmet": 5, "chestplate": 11, "leggings": 9, "boots": 5, "body": 13 },
+    "enchantability": 8,
+    "equip_sound": "minecraft:item.armor.equip_netherite",
+    "toughness": 5.0,
+    "knockback_resistance": 0.3,
+    "repair_items_tag": "wmod:repairs_obsidienne_tools",
+    "asset_id": "wmod:obsidienne"
+  }
+}

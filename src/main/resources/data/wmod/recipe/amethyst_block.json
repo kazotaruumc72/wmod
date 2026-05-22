@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "wmod:amethyst_gem"
+  },
+  "result": { "id": "wmod:amethyst_block", "count": 1 }
+}

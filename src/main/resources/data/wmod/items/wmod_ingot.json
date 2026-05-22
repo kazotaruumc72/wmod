@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "restrictions": {
+    "allow_in_ender_chest": false,
+    "ender_chest_message": "Les lingots de wmod sont trop instables pour les ender chests."
+  }
+}
